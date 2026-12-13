@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#2c7971">
   <title>Статьи — POLLENOFF</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;display=swap">
   <style>
     :root {
       --pine: #2c7971;
@@ -35,7 +36,7 @@
     .feed { flex: 1; min-height: 0; overflow: auto; scrollbar-width: none; overscroll-behavior: contain; }
     .feed::-webkit-scrollbar, .tabs::-webkit-scrollbar { display: none; }
     .hero { border-radius: 0 0 16px 16px; padding: 24px 16px; background: var(--pine); }
-    h1 { margin-bottom: 16px; color: white; font-size: 32px; line-height: 38px; font-weight: 600; }
+    h1 { margin-bottom: 16px; color: white; font-size: 32px; line-height: 1.2; font-weight: 600; }
     .promo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
     .promo-links { display: grid; gap: 8px; grid-template-rows: 162px 58px; }
     .cover { display: block; position: relative; width: 100%; overflow: hidden; border-radius: 12px; background: #e8efeb; }
@@ -56,8 +57,8 @@
     .product { position: relative; min-width: 0; height: 228px; padding: 12px; border-radius: 12px; background: linear-gradient(151deg, #f9dbd7 5%, #fcedeb); }
     .product-image { display: grid; place-items: center; height: 96px; border-radius: 6px; background: white; }
     .product-price { display: block; margin-top: 12px; font-size: 16px; font-weight: 600; }
-    .product-name { margin-top: 4px; font-size: 12px; }
-    .product-description { margin-top: 4px; font-size: 10px; color: #000b; }
+    .product-name { margin-top: 4px; font-size: 14px; }
+    .product-description { margin-top: 4px; font-size: 12px; color: #000b; }
     .product-stage { position: relative; height: 176px; overflow: hidden; }
     .product-slide {
       position: absolute; inset: 0; opacity: 0; visibility: hidden; transform: translateX(10px);
@@ -128,17 +129,17 @@
     .recommend-cover { position: relative; height: 135px; background: #e8efeb; }
     .recommend-cover span {
       position: absolute; top: 16px; left: 16px; display: flex; align-items: center; height: 24px;
-      border-radius: 20px; background: var(--pine); color: white; padding: 0 8px 3px;
+      border-radius: 20px; background: var(--pine); color: white; padding: 0 8px 3px; font-weight: 500;
     }
     .recommend-body { display: grid; padding: 16px; }
-    .recommend-body h2 { font-size: 20px; }
+    .recommend-body h2 { font-size: 20px; font-weight: 500; }
     .recommend-body p { margin-top: 6px; }
-    .recommend-body strong { margin-top: 20px; font-size: 16px; }
+    .recommend-body strong { margin-top: 20px; font-size: 16px; font-weight: 500; }
     .recommend-body .primary { margin-top: 12px; padding-bottom: 4px; }
     .primary { min-height: 48px; border-radius: 8px; padding: 0 12px 2px; background: var(--pine); color: white; font-size: 16px; font-weight: 500; }
     .search { position: absolute; z-index: 2; right: 8px; bottom: 114px; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; color: white; background: var(--pine); }
     .nav { flex: none; display: grid; grid-template-columns: repeat(4, 1fr); height: 64px; background: white; }
-    .nav > * { display: grid; justify-items: center; align-content: start; gap: 4px; padding: 12px 0 6px; line-height: 17px; color: #7b7b7b; }
+    .nav > * { display: grid; justify-items: center; align-content: start; gap: 4px; padding: 12px 0 6px; line-height: 1.2; color: #7b7b7b; }
     .nav [aria-current] { color: var(--green); font-weight: 500; }
     .home { display: grid; place-items: end center; height: 34px; padding-bottom: 8px; flex: none; }
     .home span { width: 144px; height: 5px; border-radius: 10px; background: #000; }
